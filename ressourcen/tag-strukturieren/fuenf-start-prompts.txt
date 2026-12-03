@@ -1,0 +1,23 @@
+# Fünf Start-Prompts für deinen Chatbot
+
+Stelle deinem Chat Aufgaben, Termine und relevante Projektunterlagen bereit. Nutze die fünf Prompts nacheinander im selben Gespräch. Prüfe Quellen und Plan, bevor du damit weiterarbeitest.
+
+1. Du suchst Aufgaben und Absprachen überall
+
+Erstelle aus meinen Angaben und Unterlagen eine Aufgabenübersicht mit Fristen und Zuständigkeiten. Suche relevante Absprachen heraus und nenne die Quellen. Frage nur nach fehlenden Angaben.
+
+2. Jede neue Nachricht wird zur Priorität
+
+Kläre mit mir die wichtigsten Ergebnisse dieser Woche. Zeige, wer was bis wann liefern muss, worauf ich warte und womit ich anfangen kann. Schlage eine Reihenfolge vor; frage bei Zielkonflikten nach.
+
+3. Du planst mehr Arbeit als Zeit vorhanden ist
+
+Frage nach meiner verfügbaren Arbeitszeit und dem Aufwand der Aufgaben. Erstelle einen Plan mit festen Terminen, Pausen und Puffer. Zeige, was nicht hineinpasst.
+
+4. Du bereitest jede Kleinigkeit selbst vor
+
+Reserviere Zeit für meine kreative Kernarbeit. Bündle offene Rückfragen und bereite aus meinen Angaben passende Nachrichtenentwürfe vor. Zeige fehlende Informationen. Ich prüfe die Ergebnisse; gesendet wird erst nach meinem Go.
+
+5. Neues kommt dazu, aber nichts fällt weg
+
+Wenn ich eine neue Aufgabe melde, kläre Frist und Aufwand. Zeige nötige Verschiebungen, verbleibenden Puffer und gefährdete Fristen. Ändere feste Zusagen nicht ungefragt.

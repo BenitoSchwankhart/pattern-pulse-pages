@@ -1,0 +1,12 @@
+[
+  {
+    "source": "prozess-animation-v3-standalone.html",
+    "output": "prozesse.html",
+    "sha256": "2a6d9bc034edae8953ff72d12ca4522cde1ab3c94d70a3f08c9543c969cec5d7"
+  },
+  {
+    "source": "kreativ-animation-v11-standalone.html",
+    "output": "kreation.html",
+    "sha256": "982524700bb96c1bcb3dfa27aca47d70256aec8a89a8f496baba410e88eb5a20"
+  }
+]

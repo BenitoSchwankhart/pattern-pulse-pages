@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pattern & Pulse//Webinar 01//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:webinar-01-2026-10-01@pattern-pulse.de
+DTSTAMP:20260920T120000Z
+DTSTART:20261001T080000Z
+DTEND:20261001T093000Z
+SUMMARY:Live-Webinar: KI-Agenten in verlässlichen Arbeitsprozessen
+DESCRIPTION:Live-Webinar von Pattern & Pulse. Die persönlichen Zugangsdaten erhalten Sie per E-Mail.
+LOCATION:Zoom (Zugang per E-Mail)
+URL:https://pattern-pulse.de/webinar/ki-agenten
+ORGANIZER;CN=Pattern & Pulse:mailto:n.ivanov@pattern-pulse.de
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Das Live-Webinar beginnt in 15 Minuten.
+END:VALARM
+END:VEVENT
+END:VCALENDAR
+
